@@ -1,0 +1,5 @@
+{
+  "name": "AcademiaIQ - Curriculum Analyst",
+  "description": "A high-end academic tutor tool that analyzes study materials to extract structured learning paths, difficulty levels, and exam importance scores using Gemini AI.",
+  "requestFramePermissions": []
+}
